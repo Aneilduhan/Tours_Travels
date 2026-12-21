@@ -1,13 +1,12 @@
-
-🌍 Tours & Travels Website
+Tours & Travels Website
 
 A modern travel website developed using Next.js and TypeScript, designed to simplify travel discovery and provide a user-friendly browsing experience.
 
-📌 Project Overview
+Project Overview
 
 The Tours & Travels website aims to help travelers explore destinations, discover tour packages, and plan their journeys through a modern and intuitive web interface.
 
-✨ Features
+Features
 
 - Modern and user-friendly interface
 - Responsive website design
@@ -15,7 +14,7 @@ The Tours & Travels website aims to help travelers explore destinations, discove
 - Tour package listings
 - Easy website navigation
 
-🛠️ Tech Stack
+Tech Stack
 
 - Next.js
 - React.js
@@ -24,7 +23,7 @@ The Tours & Travels website aims to help travelers explore destinations, discove
 - CSS
 - Git & GitHub
 
-🚀 Installation and Setup
+Installation and Setup
 
 Clone the repository:
 
@@ -52,14 +51,14 @@ npm run dev
 
 Open http://localhost:3000 in your browser.
 
-## 🎯 Project Objectives
+Project Objectives
 
 - Develop a modern travel website.
 - Improve frontend development skills.
 - Create reusable and maintainable components.
 - Deliver a smooth user experience.
 
-## 🔮 Future Enhancements
+Future Enhancements
 
 - Online tour booking system
 - User authentication
@@ -67,10 +66,10 @@ Open http://localhost:3000 in your browser.
 - Customer reviews and ratings
 - Advanced destination search and filtering
 
-## 👨‍💻 Author
+Author
 
 Developed by [Aneil Duhan](https://github.com/Aneilduhan)
 
-## ⭐ Support
+Support
 
 If you like this project, consider giving it a star on GitHub.
